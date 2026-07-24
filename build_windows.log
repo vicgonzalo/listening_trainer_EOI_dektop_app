@@ -1,0 +1,545 @@
+============================================================ 
+ Listening EOI Trainer v11 - Windows build 
+============================================================ 
+Working directory: C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11 
+Date: 23/07/2026 11:17:36,24 
+Python command: py -3.12 
+Python 3.12.10
+Python executable: C:\Users\SIRENE\AppData\Local\Programs\Python\Python312\python.exe
+Python architecture: AMD64
+Requirement already satisfied: pip in c:\users\sirene\documents\listening_eoi_build_kit_v11\.venv_build\lib\site-packages (25.0.1)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting pip
+  Using cached pip-26.1.2-py3-none-any.whl.metadata (4.6 kB)
+Collecting setuptools
+  Downloading setuptools-83.0.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting wheel
+  Downloading wheel-0.47.0-py3-none-any.whl.metadata (2.3 kB)
+Collecting packaging>=24.0 (from wheel)
+  Downloading packaging-26.2-py3-none-any.whl.metadata (3.5 kB)
+Using cached pip-26.1.2-py3-none-any.whl (1.8 MB)
+Downloading setuptools-83.0.0-py3-none-any.whl (1.0 MB)
+   ---------------------------------------- 1.0/1.0 MB 5.3 MB/s eta 0:00:00
+Downloading wheel-0.47.0-py3-none-any.whl (32 kB)
+Downloading packaging-26.2-py3-none-any.whl (100 kB)
+Installing collected packages: setuptools, pip, packaging, wheel
+  Attempting uninstall: pip
+    Found existing installation: pip 25.0.1
+    Uninstalling pip-25.0.1:
+      Successfully uninstalled pip-25.0.1
+Successfully installed packaging-26.2 pip-26.1.2 setuptools-83.0.0 wheel-0.47.0
+Collecting av>=14.0.0
+  Downloading av-18.0.0-cp311-abi3-win_amd64.whl.metadata (4.7 kB)
+Downloading av-18.0.0-cp311-abi3-win_amd64.whl (27.6 MB)
+   ---------------------------------------- 27.6/27.6 MB 41.6 MB/s  0:00:00
+Installing collected packages: av
+Successfully installed av-18.0.0
+Ignoring audioop-lts: markers 'python_version >= "3.13"' don't match your environment
+Collecting pyinstaller<7,>=6.11 (from -r requirements-build.txt (line 3))
+  Downloading pyinstaller-6.21.0-py3-none-win_amd64.whl.metadata (8.5 kB)
+Collecting requests>=2.31 (from -r requirements-build.txt (line 4))
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting feedparser>=6.0.11 (from -r requirements-build.txt (line 5))
+  Downloading feedparser-6.0.12-py3-none-any.whl.metadata (2.7 kB)
+Collecting yt-dlp>=2025.1.15 (from -r requirements-build.txt (line 6))
+  Downloading yt_dlp-2026.7.4-py3-none-any.whl.metadata (183 kB)
+Collecting faster-whisper>=1.1.0 (from -r requirements-build.txt (line 7))
+  Downloading faster_whisper-1.2.1-py3-none-any.whl.metadata (16 kB)
+Collecting imageio-ffmpeg>=0.5.1 (from -r requirements-build.txt (line 8))
+  Downloading imageio_ffmpeg-0.6.0-py3-none-win_amd64.whl.metadata (1.5 kB)
+Collecting reportlab>=4.2 (from -r requirements-build.txt (line 9))
+  Downloading reportlab-5.0.0-py3-none-any.whl.metadata (1.6 kB)
+Requirement already satisfied: av>=14.0.0 in .\.venv_build\Lib\site-packages (from -r requirements-build.txt (line 10)) (18.0.0)
+Collecting certifi>=2024.8.30 (from -r requirements-build.txt (line 11))
+  Downloading certifi-2026.7.22-py3-none-any.whl.metadata (2.5 kB)
+Collecting brotli>=1.1.0 (from -r requirements-build.txt (line 12))
+  Downloading brotli-1.2.0-cp312-cp312-win_amd64.whl.metadata (6.3 kB)
+Collecting pycryptodomex>=3.20.0 (from -r requirements-build.txt (line 13))
+  Downloading pycryptodomex-3.23.0-cp37-abi3-win_amd64.whl.metadata (3.5 kB)
+Collecting altgraph (from pyinstaller<7,>=6.11->-r requirements-build.txt (line 3))
+  Downloading altgraph-0.17.5-py2.py3-none-any.whl.metadata (7.5 kB)
+Requirement already satisfied: packaging>=22.0 in .\.venv_build\Lib\site-packages (from pyinstaller<7,>=6.11->-r requirements-build.txt (line 3)) (26.2)
+Collecting pefile>=2022.5.30 (from pyinstaller<7,>=6.11->-r requirements-build.txt (line 3))
+  Downloading pefile-2024.8.26-py3-none-any.whl.metadata (1.4 kB)
+Collecting pyinstaller-hooks-contrib>=2026.6 (from pyinstaller<7,>=6.11->-r requirements-build.txt (line 3))
+  Downloading pyinstaller_hooks_contrib-2026.6-py3-none-any.whl.metadata (16 kB)
+Collecting pywin32-ctypes>=0.2.1 (from pyinstaller<7,>=6.11->-r requirements-build.txt (line 3))
+  Downloading pywin32_ctypes-0.2.3-py3-none-any.whl.metadata (3.9 kB)
+Requirement already satisfied: setuptools>=42.0.0 in .\.venv_build\Lib\site-packages (from pyinstaller<7,>=6.11->-r requirements-build.txt (line 3)) (83.0.0)
+Collecting charset_normalizer<4,>=2 (from requests>=2.31->-r requirements-build.txt (line 4))
+  Downloading charset_normalizer-3.4.9-cp312-cp312-win_amd64.whl.metadata (42 kB)
+Collecting idna<4,>=2.5 (from requests>=2.31->-r requirements-build.txt (line 4))
+  Downloading idna-3.18-py3-none-any.whl.metadata (6.1 kB)
+Collecting urllib3<3,>=1.26 (from requests>=2.31->-r requirements-build.txt (line 4))
+  Downloading urllib3-2.7.0-py3-none-any.whl.metadata (6.9 kB)
+Collecting sgmllib3k (from feedparser>=6.0.11->-r requirements-build.txt (line 5))
+  Downloading sgmllib3k-1.0.0.tar.gz (5.8 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting ctranslate2<5,>=4.0 (from faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading ctranslate2-4.8.1-cp312-cp312-win_amd64.whl.metadata (11 kB)
+Collecting huggingface-hub>=0.21 (from faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading huggingface_hub-1.24.0-py3-none-any.whl.metadata (16 kB)
+Collecting tokenizers<1,>=0.13 (from faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading tokenizers-0.23.1-cp310-abi3-win_amd64.whl.metadata (10 kB)
+Collecting onnxruntime<2,>=1.14 (from faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading onnxruntime-1.27.0-cp312-cp312-win_amd64.whl.metadata (5.6 kB)
+Collecting tqdm (from faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading tqdm-4.69.0-py3-none-any.whl.metadata (57 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting numpy (from ctranslate2<5,>=4.0->faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading numpy-2.5.1-cp312-cp312-win_amd64.whl.metadata (6.6 kB)
+Collecting pyyaml<7,>=5.3 (from ctranslate2<5,>=4.0->faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading pyyaml-6.0.3-cp312-cp312-win_amd64.whl.metadata (2.4 kB)
+Collecting flatbuffers (from onnxruntime<2,>=1.14->faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading flatbuffers-25.12.19-py2.py3-none-any.whl.metadata (1.0 kB)
+Collecting protobuf>=4.25.8 (from onnxruntime<2,>=1.14->faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading protobuf-7.35.1-cp310-abi3-win_amd64.whl.metadata (595 bytes)
+Collecting click<9.0.0,>=8.4.2 (from huggingface-hub>=0.21->faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading click-8.4.2-py3-none-any.whl.metadata (2.6 kB)
+Collecting filelock>=3.10.0 (from huggingface-hub>=0.21->faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading filelock-3.32.0-py3-none-any.whl.metadata (2.0 kB)
+Collecting fsspec>=2023.5.0 (from huggingface-hub>=0.21->faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading fsspec-2026.6.0-py3-none-any.whl.metadata (10 kB)
+Collecting hf-xet<2.0.0,>=1.5.1 (from huggingface-hub>=0.21->faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading hf_xet-1.5.2-cp38-abi3-win_amd64.whl.metadata (4.9 kB)
+Collecting httpx<1,>=0.23.0 (from huggingface-hub>=0.21->faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting typing-extensions>=4.1.0 (from huggingface-hub>=0.21->faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting colorama (from click<9.0.0,>=8.4.2->huggingface-hub>=0.21->faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting anyio (from httpx<1,>=0.23.0->huggingface-hub>=0.21->faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading anyio-4.14.2-py3-none-any.whl.metadata (4.6 kB)
+Collecting httpcore==1.* (from httpx<1,>=0.23.0->huggingface-hub>=0.21->faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting h11>=0.16 (from httpcore==1.*->httpx<1,>=0.23.0->huggingface-hub>=0.21->faster-whisper>=1.1.0->-r requirements-build.txt (line 7))
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting pillow>=9.0.0 (from reportlab>=4.2->-r requirements-build.txt (line 9))
+  Downloading pillow-12.3.0-cp312-cp312-win_amd64.whl.metadata (9.3 kB)
+Downloading pyinstaller-6.21.0-py3-none-win_amd64.whl (1.4 MB)
+   ---------------------------------------- 1.4/1.4 MB 18.0 MB/s  0:00:00
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.4.9-cp312-cp312-win_amd64.whl (162 kB)
+Downloading idna-3.18-py3-none-any.whl (65 kB)
+Downloading urllib3-2.7.0-py3-none-any.whl (131 kB)
+Downloading feedparser-6.0.12-py3-none-any.whl (81 kB)
+Downloading yt_dlp-2026.7.4-py3-none-any.whl (3.2 MB)
+   ---------------------------------------- 3.2/3.2 MB 62.2 MB/s  0:00:00
+Downloading faster_whisper-1.2.1-py3-none-any.whl (1.1 MB)
+   ---------------------------------------- 1.1/1.1 MB 27.6 MB/s  0:00:00
+Downloading ctranslate2-4.8.1-cp312-cp312-win_amd64.whl (19.2 MB)
+   ---------------------------------------- 19.2/19.2 MB 93.4 MB/s  0:00:00
+Downloading onnxruntime-1.27.0-cp312-cp312-win_amd64.whl (13.4 MB)
+   ---------------------------------------- 13.4/13.4 MB 32.2 MB/s  0:00:00
+Downloading pyyaml-6.0.3-cp312-cp312-win_amd64.whl (154 kB)
+Downloading tokenizers-0.23.1-cp310-abi3-win_amd64.whl (2.8 MB)
+   ---------------------------------------- 2.8/2.8 MB 79.3 MB/s  0:00:00
+Downloading huggingface_hub-1.24.0-py3-none-any.whl (771 kB)
+   ---------------------------------------- 771.9/771.9 kB 16.4 MB/s  0:00:00
+Downloading click-8.4.2-py3-none-any.whl (119 kB)
+Downloading hf_xet-1.5.2-cp38-abi3-win_amd64.whl (4.0 MB)
+   ---------------------------------------- 4.0/4.0 MB 59.1 MB/s  0:00:00
+Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading imageio_ffmpeg-0.6.0-py3-none-win_amd64.whl (31.2 MB)
+   ---------------------------------------- 31.2/31.2 MB 64.0 MB/s  0:00:00
+Downloading reportlab-5.0.0-py3-none-any.whl (2.0 MB)
+   ---------------------------------------- 2.0/2.0 MB 113.0 MB/s  0:00:00
+Downloading certifi-2026.7.22-py3-none-any.whl (136 kB)
+Downloading brotli-1.2.0-cp312-cp312-win_amd64.whl (369 kB)
+Downloading pycryptodomex-3.23.0-cp37-abi3-win_amd64.whl (1.8 MB)
+   ---------------------------------------- 1.8/1.8 MB 49.7 MB/s  0:00:00
+Downloading filelock-3.32.0-py3-none-any.whl (97 kB)
+Downloading fsspec-2026.6.0-py3-none-any.whl (203 kB)
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading numpy-2.5.1-cp312-cp312-win_amd64.whl (12.4 MB)
+   ---------------------------------------- 12.4/12.4 MB 28.8 MB/s  0:00:00
+Downloading pefile-2024.8.26-py3-none-any.whl (74 kB)
+Downloading pillow-12.3.0-cp312-cp312-win_amd64.whl (7.2 MB)
+   ---------------------------------------- 7.2/7.2 MB 49.4 MB/s  0:00:00
+Downloading protobuf-7.35.1-cp310-abi3-win_amd64.whl (439 kB)
+Downloading pyinstaller_hooks_contrib-2026.6-py3-none-any.whl (457 kB)
+Downloading pywin32_ctypes-0.2.3-py3-none-any.whl (30 kB)
+Downloading tqdm-4.69.0-py3-none-any.whl (676 kB)
+   ---------------------------------------- 676.7/676.7 kB ?  0:00:00
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading altgraph-0.17.5-py2.py3-none-any.whl (21 kB)
+Downloading anyio-4.14.2-py3-none-any.whl (125 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+Building wheels for collected packages: sgmllib3k
+  Building wheel for sgmllib3k (pyproject.toml): started
+  Building wheel for sgmllib3k (pyproject.toml): finished with status 'done'
+  Created wheel for sgmllib3k: filename=sgmllib3k-1.0.0-py3-none-any.whl size=6103 sha256=a505a5b626117d735c89f15d8f7e69845ba54128a9057ab726c7540a8b147cfa
+  Stored in directory: c:\users\sirene\appdata\local\pip\cache\wheels\03\f5\1a\23761066dac1d0e8e683e5fdb27e12de53209d05a4a37e6246
+Successfully built sgmllib3k
+Installing collected packages: sgmllib3k, flatbuffers, brotli, altgraph, yt-dlp, urllib3, typing-extensions, pyyaml, pywin32-ctypes, pyinstaller-hooks-contrib, pycryptodomex, protobuf, pillow, pefile, numpy, imageio-ffmpeg, idna, hf-xet, h11, fsspec, filelock, feedparser, colorama, charset_normalizer, certifi, tqdm, requests, reportlab, pyinstaller, onnxruntime, httpcore, ctranslate2, click, anyio, httpx, huggingface-hub, tokenizers, faster-whisper
+
+Successfully installed altgraph-0.17.5 anyio-4.14.2 brotli-1.2.0 certifi-2026.7.22 charset_normalizer-3.4.9 click-8.4.2 colorama-0.4.6 ctranslate2-4.8.1 faster-whisper-1.2.1 feedparser-6.0.12 filelock-3.32.0 flatbuffers-25.12.19 fsspec-2026.6.0 h11-0.16.0 hf-xet-1.5.2 httpcore-1.0.9 httpx-0.28.1 huggingface-hub-1.24.0 idna-3.18 imageio-ffmpeg-0.6.0 numpy-2.5.1 onnxruntime-1.27.0 pefile-2024.8.26 pillow-12.3.0 protobuf-7.35.1 pycryptodomex-3.23.0 pyinstaller-6.21.0 pyinstaller-hooks-contrib-2026.6 pywin32-ctypes-0.2.3 pyyaml-6.0.3 reportlab-5.0.0 requests-2.34.2 sgmllib3k-1.0.0 tokenizers-0.23.1 tqdm-4.69.0 typing-extensions-4.16.0 urllib3-2.7.0 yt-dlp-2026.7.4
+Installed package versions: 
+pyinstaller: 6.21.0
+requests: 2.34.2
+feedparser: 6.0.12
+yt-dlp: 2026.7.4
+faster-whisper: 1.2.1
+imageio-ffmpeg: 0.6.0
+reportlab: 5.0.0
+av: 18.0.0
+ctranslate2: 4.8.1
+Running PyInstaller... 
+278 INFO: PyInstaller: 6.21.0, contrib hooks: 2026.6
+278 INFO: Python: 3.12.10
+308 INFO: Platform: Windows-11-10.0.26200-SP0
+308 INFO: Python environment: C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build
+312 INFO: Removing temporary files and cleaning cache in C:\Users\SIRENE\AppData\Local\pyinstaller
+139 WARNING: Failed to collect submodules for 'urllib3.contrib.emscripten' because importing 'urllib3.contrib.emscripten' raised: ModuleNotFoundError: No module named 'js'
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pkcs1_15.py:70: UserWarning: Warning: skipping extended tests for Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "PKCS1-v1.5"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pkcs1_15.py:117: UserWarning: Warning: skipping extended tests for Signature Generation 186-2
+  test_vectors_sign  = load_test_vectors(("Signature", "PKCS1-v1.5"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pkcs1_15.py:122: UserWarning: Warning: skipping extended tests for Signature Generation 186-3
+  test_vectors_sign += load_test_vectors(("Signature", "PKCS1-v1.5"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pss.py:117: UserWarning: Warning: skipping extended tests for Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "PKCS1-PSS"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pss.py:169: UserWarning: Warning: skipping extended tests for Signature Generation 186-2
+  test_vectors_sign = load_test_vectors(("Signature", "PKCS1-PSS"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pss.py:174: UserWarning: Warning: skipping extended tests for Signature Generation 186-3
+  test_vectors_sign += load_test_vectors(("Signature", "PKCS1-PSS"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:159: UserWarning: Warning: skipping extended tests for Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "DSA"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:197: UserWarning: Warning: skipping extended tests for Signature Creation 186-3
+  test_vectors_sign = load_test_vectors(("Signature", "DSA"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:307: UserWarning: Warning: skipping extended tests for ECDSA Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "ECDSA"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:314: UserWarning: Warning: skipping extended tests for ECDSA Signature Verification 186-3
+  test_vectors_verify += load_test_vectors(("Signature", "ECDSA"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:357: UserWarning: Warning: skipping extended tests for ECDSA Signature Verification 186-3
+  test_vectors_sign = load_test_vectors(("Signature", "ECDSA"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:779: UserWarning: Warning: skipping extended tests for P-192 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:800: UserWarning: Warning: skipping extended tests for P-224 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:821: UserWarning: Warning: skipping extended tests for P-256 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:842: UserWarning: Warning: skipping extended tests for P-384 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:863: UserWarning: Warning: skipping extended tests for P-521 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+933 INFO: HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+51221 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11',
+ 'C:\\Users\\SIRENE\\AppData\\Local\\Programs\\Python\\Python312\\python312.zip',
+ 'C:\\Users\\SIRENE\\AppData\\Local\\Programs\\Python\\Python312\\DLLs',
+ 'C:\\Users\\SIRENE\\AppData\\Local\\Programs\\Python\\Python312\\Lib',
+ 'C:\\Users\\SIRENE\\AppData\\Local\\Programs\\Python\\Python312',
+ 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build',
+ 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages',
+ 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11']
+52005 INFO: Appending 'binaries' from .spec
+52005 INFO: Appending 'datas' from .spec
+52016 INFO: checking Analysis
+52016 INFO: Building Analysis because Analysis-00.toc is non existent
+52016 INFO: Looking for Python shared library...
+52016 INFO: Using Python shared library: C:\Users\SIRENE\AppData\Local\Programs\Python\Python312\python312.dll
+52016 INFO: Running Analysis Analysis-00.toc
+52016 INFO: Target bytecode optimization level: 0
+52016 INFO: Initializing module dependency graph...
+52016 INFO: Initializing module graph hook caches...
+52022 INFO: Analyzing modules for base_library.zip ...
+53221 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+53631 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+54606 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+55555 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+55897 INFO: Caching module dependency graph...
+55922 INFO: Analyzing C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\listening_eoi_trainer_v11.py
+56071 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+56173 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+56173 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+56789 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+56823 INFO: Processing standard module hook 'hook-urllib3.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+56905 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+56905 INFO: SetuptoolsInfo: initializing cached setuptools info...
+57449 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+57455 INFO: Processing standard module hook 'hook-setuptools.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+57480 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+57480 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+57521 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+57521 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+57521 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+57521 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+57521 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+57631 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+57806 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+57873 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+58055 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+58440 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+58589 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+58589 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+59088 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+59088 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+59456 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+59755 INFO: Processing standard module hook 'hook-certifi.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+59788 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+60105 INFO: Processing standard module hook 'hook-yt_dlp.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\yt_dlp\\__pyinstaller'
+134 WARNING: Failed to collect submodules for 'urllib3.contrib.emscripten' because importing 'urllib3.contrib.emscripten' raised: ModuleNotFoundError: No module named 'js'
+60991 WARNING: collect_data_files - skipping data collection for module 'curl_cffi' as it is not a package.
+60991 WARNING: collect_data_files - skipping data collection for module 'yt_dlp_ejs' as it is not a package.
+61373 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+61922 INFO: Processing standard module hook 'hook-sqlite3.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+62289 INFO: Processing standard module hook 'hook-Cryptodome.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+71824 INFO: Processing standard module hook 'hook-imageio_ffmpeg.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+71857 INFO: Processing standard module hook 'hook-av.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+72505 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+74207 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+75153 INFO: Processing pre-safe-import-module hook 'hook-tensorflow.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+75686 INFO: Processing standard module hook 'hook-anyio.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+78625 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+78718 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+79308 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+79976 INFO: Processing standard module hook 'hook-fsspec.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+80825 INFO: Processing standard module hook 'hook-onnxruntime.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+80959 INFO: Processing standard module hook 'hook-reportlab.lib.utils.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+81025 INFO: Processing standard module hook 'hook-reportlab.pdfbase._fontdata.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+82542 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+82592 INFO: Analyzing hidden import 'yt_dlp.__main__'
+82592 INFO: Analyzing hidden import 'yt_dlp.__pyinstaller'
+82592 INFO: Analyzing hidden import 'yt_dlp.__pyinstaller.hook-yt_dlp'
+82625 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+82625 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.importlib_metadata'!
+82642 INFO: Processing standard module hook 'hook-setuptools._vendor.importlib_metadata.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+82659 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+82659 INFO: Setuptools: 'zipp' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.zipp'!
+82691 INFO: Processing standard module hook 'hook-win32ctypes.core.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+83442 INFO: Analyzing hidden import 'yt_dlp.compat._deprecated'
+83442 INFO: Analyzing hidden import 'yt_dlp.compat._legacy'
+83455 INFO: Analyzing hidden import 'yt_dlp.utils._deprecated'
+83455 INFO: Analyzing hidden import 'yt_dlp.utils._legacy'
+83459 INFO: Analyzing hidden import 'requests.help'
+83459 INFO: Analyzing hidden import 'certifi.__main__'
+83459 INFO: Analyzing hidden import 'certifi.tests'
+83459 INFO: Analyzing hidden import 'certifi.tests.test_certify'
+83459 INFO: Analyzing hidden import 'Cryptodome.Cipher.ARC4'
+83471 INFO: Analyzing hidden import 'Cryptodome.Cipher.CAST'
+83471 INFO: Analyzing hidden import 'Cryptodome.Cipher.ChaCha20'
+83476 INFO: Analyzing hidden import 'Cryptodome.Cipher.ChaCha20_Poly1305'
+83476 INFO: Analyzing hidden import 'Cryptodome.Cipher.Salsa20'
+83476 INFO: Analyzing hidden import 'Cryptodome.Cipher._ARC4'
+83476 INFO: Analyzing hidden import 'Cryptodome.Cipher._Salsa20'
+83476 INFO: Analyzing hidden import 'Cryptodome.Cipher._chacha20'
+83476 INFO: Analyzing hidden import 'Cryptodome.Cipher._pkcs1_decode'
+83476 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_aes'
+83487 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_aesni'
+83487 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_arc2'
+83487 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_blowfish'
+83487 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_cast'
+83487 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_cbc'
+83487 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_cfb'
+83487 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_ctr'
+83487 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_des'
+83487 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_des3'
+83487 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_ecb'
+83487 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_eksblowfish'
+83487 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_ocb'
+83487 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_ofb'
+83487 INFO: Analyzing hidden import 'Cryptodome.Hash.BLAKE2b'
+83487 INFO: Analyzing hidden import 'Cryptodome.Hash.KMAC128'
+83492 INFO: Analyzing hidden import 'Cryptodome.Hash.KMAC256'
+83492 INFO: Analyzing hidden import 'Cryptodome.Hash.KangarooTwelve'
+83503 INFO: Analyzing hidden import 'Cryptodome.Hash.MD2'
+83503 INFO: Analyzing hidden import 'Cryptodome.Hash.MD4'
+83503 INFO: Analyzing hidden import 'Cryptodome.Hash.RIPEMD'
+83509 INFO: Analyzing hidden import 'Cryptodome.Hash.SHA'
+83509 INFO: Analyzing hidden import 'Cryptodome.Hash.SHAKE128'
+83509 INFO: Analyzing hidden import 'Cryptodome.Hash.SHAKE256'
+83509 INFO: Analyzing hidden import 'Cryptodome.Hash.TupleHash128'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash.TupleHash256'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash.TurboSHAKE256'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._BLAKE2b'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._BLAKE2s'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._MD2'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._MD4'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._MD5'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._RIPEMD160'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._SHA1'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._SHA224'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._SHA256'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._SHA384'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._SHA512'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._ghash_clmul'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._ghash_portable'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._keccak'
+83519 INFO: Analyzing hidden import 'Cryptodome.Hash._poly1305'
+83519 INFO: Analyzing hidden import 'Cryptodome.Math._modexp'
+83519 INFO: Analyzing hidden import 'Cryptodome.Protocol.DH'
+83559 INFO: Analyzing hidden import 'Cryptodome.Protocol.HPKE'
+83559 INFO: Analyzing hidden import 'Cryptodome.Protocol.SecretSharing'
+83576 INFO: Analyzing hidden import 'Cryptodome.Protocol._scrypt'
+83576 INFO: Analyzing hidden import 'Cryptodome.PublicKey.DSA'
+83576 INFO: Analyzing hidden import 'Cryptodome.PublicKey.ElGamal'
+83592 INFO: Analyzing hidden import 'Cryptodome.PublicKey._curve25519'
+83592 INFO: Analyzing hidden import 'Cryptodome.PublicKey._curve448'
+83592 INFO: Analyzing hidden import 'Cryptodome.PublicKey._ec_ws'
+83592 INFO: Analyzing hidden import 'Cryptodome.PublicKey._ed25519'
+83592 INFO: Analyzing hidden import 'Cryptodome.PublicKey._ed448'
+83592 INFO: Analyzing hidden import 'Cryptodome.SelfTest'
+83592 INFO: Analyzing hidden import 'Cryptodome.SelfTest.Cipher'
+83859 INFO: Analyzing hidden import 'Cryptodome.SelfTest.Hash'
+83972 INFO: Analyzing hidden import 'Cryptodome.SelfTest.IO'
+83976 INFO: Analyzing hidden import 'Cryptodome.SelfTest.Math'
+84009 INFO: Analyzing hidden import 'Cryptodome.SelfTest.Protocol'
+84076 INFO: Analyzing hidden import 'Cryptodome.SelfTest.PublicKey'
+84242 INFO: Analyzing hidden import 'Cryptodome.SelfTest.Random'
+84259 INFO: Analyzing hidden import 'Cryptodome.SelfTest.Signature'
+84322 INFO: Analyzing hidden import 'Cryptodome.SelfTest.Util'
+84359 INFO: Analyzing hidden import 'Cryptodome.SelfTest.__main__'
+84359 INFO: Analyzing hidden import 'Cryptodome.Util._cpuid_c'
+84359 INFO: Analyzing hidden import 'Cryptodome.Util._strxor'
+84359 INFO: Analyzing hidden import 'faster_whisper.assets'
+84359 INFO: Analyzing hidden import 'ctranslate2.converters.eole_ct2'
+84369 INFO: Analyzing hidden import 'huggingface_hub._hot_reload'
+84369 INFO: Analyzing hidden import 'huggingface_hub._hot_reload.client'
+84376 INFO: Analyzing hidden import 'huggingface_hub.cli._city_game'
+84401 INFO: Analyzing hidden import 'huggingface_hub.cli._completion'
+84626 INFO: Analyzing hidden import 'huggingface_hub.cli.deprecated_cli'
+84626 INFO: Analyzing hidden import 'huggingface_hub.dataclasses'
+84643 INFO: Analyzing hidden import 'huggingface_hub.inference._mcp._cli_hacks'
+84643 INFO: Analyzing hidden import 'huggingface_hub.inference._mcp.cli'
+84655 INFO: Analyzing hidden import 'tokenizers.tools'
+84659 INFO: Analyzing hidden import 'av.__main__'
+84659 INFO: Analyzing hidden import 'av.container.pyio'
+84671 INFO: Analyzing hidden import 'av.datasets'
+84676 INFO: Analyzing hidden import 'av.dictionary'
+84676 INFO: Analyzing hidden import 'av.filter.link'
+84676 INFO: Analyzing hidden import 'av.opaque'
+84676 INFO: Analyzing hidden import 'av.sidedata.encparams'
+84676 INFO: Analyzing hidden import 'av.utils'
+84676 INFO: Analyzing hidden import 'imageio_ffmpeg.binaries'
+84676 INFO: Analyzing hidden import 'reportlab.graphics.barcode'
+84759 INFO: Analyzing hidden import 'reportlab.graphics.barcode.code128'
+84776 INFO: Analyzing hidden import 'reportlab.graphics.barcode.code39'
+84776 INFO: Analyzing hidden import 'reportlab.graphics.barcode.code93'
+84776 INFO: Analyzing hidden import 'reportlab.graphics.barcode.ecc200datamatrix'
+84793 INFO: Analyzing hidden import 'reportlab.graphics.barcode.fourstate'
+84793 INFO: Analyzing hidden import 'reportlab.graphics.barcode.lto'
+84806 INFO: Analyzing hidden import 'reportlab.graphics.barcode.test'
+84826 INFO: Analyzing hidden import 'reportlab.graphics.charts.axes'
+84901 INFO: Analyzing hidden import 'reportlab.graphics.charts.barcharts'
+84959 INFO: Analyzing hidden import 'reportlab.graphics.charts.dotbox'
+85021 INFO: Analyzing hidden import 'reportlab.graphics.charts.doughnut'
+85026 INFO: Analyzing hidden import 'reportlab.graphics.charts.markers'
+85037 INFO: Analyzing hidden import 'reportlab.graphics.charts.slidebox'
+85043 INFO: Analyzing hidden import 'reportlab.graphics.charts.spider'
+85052 INFO: Analyzing hidden import 'reportlab.graphics.samples'
+85052 INFO: Analyzing hidden import 'reportlab.graphics.samples.bubble'
+85059 INFO: Analyzing hidden import 'reportlab.graphics.samples.clustered_bar'
+85059 INFO: Analyzing hidden import 'reportlab.graphics.samples.clustered_column'
+85059 INFO: Analyzing hidden import 'reportlab.graphics.samples.exploded_pie'
+85068 INFO: Analyzing hidden import 'reportlab.graphics.samples.filled_radar'
+85068 INFO: Analyzing hidden import 'reportlab.graphics.samples.line_chart'
+85076 INFO: Analyzing hidden import 'reportlab.graphics.samples.linechart_with_markers'
+85076 INFO: Analyzing hidden import 'reportlab.graphics.samples.radar'
+85076 INFO: Analyzing hidden import 'reportlab.graphics.samples.runall'
+85076 INFO: Analyzing hidden import 'reportlab.graphics.samples.scatter'
+85076 INFO: Analyzing hidden import 'reportlab.graphics.samples.scatter_lines'
+85093 INFO: Analyzing hidden import 'reportlab.graphics.samples.scatter_lines_markers'
+85093 INFO: Analyzing hidden import 'reportlab.graphics.samples.simple_pie'
+85093 INFO: Analyzing hidden import 'reportlab.graphics.samples.stacked_bar'
+85126 INFO: Analyzing hidden import 'reportlab.graphics.samples.stacked_column'
+85139 INFO: Analyzing hidden import 'reportlab.graphics.svgpath'
+85143 INFO: Analyzing hidden import 'reportlab.graphics.testdrawings'
+85155 INFO: Analyzing hidden import 'reportlab.graphics.widgets.adjustableArrow'
+85155 INFO: Analyzing hidden import 'reportlab.graphics.widgets.eventcal'
+85159 INFO: Analyzing hidden import 'reportlab.graphics.widgets.table'
+85170 INFO: Analyzing hidden import 'reportlab.lib.codecharts'
+85202 INFO: Analyzing hidden import 'reportlab.lib.extformat'
+85202 INFO: Analyzing hidden import 'reportlab.lib.fontfinder'
+85209 INFO: Analyzing hidden import 'reportlab.lib.pygments2xpre'
+85218 INFO: Analyzing hidden import 'reportlab.lib.testutils'
+85226 INFO: Analyzing hidden import 'reportlab.lib.yaml'
+85226 INFO: Analyzing hidden import 'reportlab.pdfbase._can_cmap_data'
+85226 INFO: Analyzing hidden import 'reportlab.pdfbase.pdfform'
+85243 INFO: Analyzing hidden import 'reportlab.platypus.figures'
+85258 INFO: Analyzing hidden import 'reportlab.platypus.para'
+85305 INFO: Analyzing hidden import 'reportlab.platypus.tableofcontents'
+85309 INFO: Analyzing hidden import 'reportlab.rl_settings'
+85321 INFO: Analyzing hidden import 'feedparser.namespaces.admin'
+85321 INFO: Processing module hooks (post-graph stage)...
+85893 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+86126 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks'
+86159 INFO: Performing binary vs. data reclassification (1060 entries)
+86402 INFO: Looking for ctypes DLLs
+86543 INFO: Analyzing run-time hooks ...
+86552 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+86552 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+86560 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+86560 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+86560 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+86640 INFO: Creating base_library.zip...
+86660 INFO: Looking for dynamic libraries
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pkcs1_15.py:70: UserWarning: Warning: skipping extended tests for Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "PKCS1-v1.5"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pkcs1_15.py:117: UserWarning: Warning: skipping extended tests for Signature Generation 186-2
+  test_vectors_sign  = load_test_vectors(("Signature", "PKCS1-v1.5"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pkcs1_15.py:122: UserWarning: Warning: skipping extended tests for Signature Generation 186-3
+  test_vectors_sign += load_test_vectors(("Signature", "PKCS1-v1.5"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pss.py:117: UserWarning: Warning: skipping extended tests for Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "PKCS1-PSS"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pss.py:169: UserWarning: Warning: skipping extended tests for Signature Generation 186-2
+  test_vectors_sign = load_test_vectors(("Signature", "PKCS1-PSS"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pss.py:174: UserWarning: Warning: skipping extended tests for Signature Generation 186-3
+  test_vectors_sign += load_test_vectors(("Signature", "PKCS1-PSS"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:159: UserWarning: Warning: skipping extended tests for Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "DSA"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:197: UserWarning: Warning: skipping extended tests for Signature Creation 186-3
+  test_vectors_sign = load_test_vectors(("Signature", "DSA"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:307: UserWarning: Warning: skipping extended tests for ECDSA Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "ECDSA"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:314: UserWarning: Warning: skipping extended tests for ECDSA Signature Verification 186-3
+  test_vectors_verify += load_test_vectors(("Signature", "ECDSA"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:357: UserWarning: Warning: skipping extended tests for ECDSA Signature Verification 186-3
+  test_vectors_sign = load_test_vectors(("Signature", "ECDSA"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:779: UserWarning: Warning: skipping extended tests for P-192 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:800: UserWarning: Warning: skipping extended tests for P-224 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:821: UserWarning: Warning: skipping extended tests for P-256 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:842: UserWarning: Warning: skipping extended tests for P-384 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:863: UserWarning: Warning: skipping extended tests for P-521 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+95128 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\numpy.libs', 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\av.libs', 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\ctranslate2', 'C:\\Users\\SIRENE\\Documents\\listening_eoi_build_kit_v11\\.venv_build\\Lib\\site-packages\\ctranslate2/../_rocm_sdk_core/bin']
+95128 INFO: Extra DLL search directories (PATH): []
+96390 INFO: Warnings written to C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\build\ListeningEOITrainer\warn-ListeningEOITrainer.txt
+96571 INFO: Graph cross-reference written to C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\build\ListeningEOITrainer\xref-ListeningEOITrainer.html
+97667 INFO: checking PYZ
+97667 INFO: Building PYZ because PYZ-00.toc is non existent
+97667 INFO: Building PYZ (ZlibArchive) C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\build\ListeningEOITrainer\PYZ-00.pyz
+99299 INFO: Building PYZ (ZlibArchive) C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\build\ListeningEOITrainer\PYZ-00.pyz completed successfully.
+99798 INFO: checking PKG
+99798 INFO: Building PKG because PKG-00.toc is non existent
+99798 INFO: Building PKG (CArchive) ListeningEOITrainer.pkg
+99964 INFO: Building PKG (CArchive) ListeningEOITrainer.pkg completed successfully.
+99982 INFO: Bootloader C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\.venv_build\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\run.exe
+99982 INFO: checking EXE
+99982 INFO: Building EXE because EXE-00.toc is non existent
+99982 INFO: Building EXE from EXE-00.toc
+99982 INFO: Copying bootloader EXE to C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\build\ListeningEOITrainer\ListeningEOITrainer.exe
+100076 INFO: Copying icon to EXE
+100112 INFO: Copying 0 resources to EXE
+100112 INFO: Embedding manifest in EXE
+100147 INFO: Appending PKG archive to EXE
+100457 INFO: Fixing EXE headers
+101638 INFO: Building EXE from EXE-00.toc completed successfully.
+101661 INFO: checking COLLECT
+101663 INFO: Building COLLECT because COLLECT-00.toc is non existent
+101663 INFO: Building COLLECT COLLECT-00.toc
+107682 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+107797 INFO: Build complete! The results are available in: C:\Users\SIRENE\Documents\listening_eoi_build_kit_v11\dist
+Adding imports: ['yt_dlp.compat._legacy', 'yt_dlp.compat._deprecated', 'yt_dlp.utils._legacy', 'yt_dlp.utils._deprecated', 'Cryptodome', 'requests', 'requests.__version__', 'requests._internal_utils', 'requests._types', 'requests.adapters', 'requests.api', 'requests.auth', 'requests.certs', 'requests.compat', 'requests.cookies', 'requests.exceptions', 'requests.help', 'requests.hooks', 'requests.models', 'requests.packages', 'requests.sessions', 'requests.status_codes', 'requests.structures', 'requests.utils', 'urllib3', 'urllib3._base_connection', 'urllib3._collections', 'urllib3._request_methods', 'urllib3._version', 'urllib3.connection', 'urllib3.connectionpool', 'urllib3.contrib', 'urllib3.contrib.pyopenssl', 'urllib3.contrib.socks', 'urllib3.exceptions', 'urllib3.fields', 'urllib3.filepost', 'urllib3.http2', 'urllib3.http2.connection', 'urllib3.http2.probe', 'urllib3.poolmanager', 'urllib3.response', 'urllib3.util', 'urllib3.util.connection', 'urllib3.util.proxy', 'urllib3.util.request', 'urllib3.util.response', 'urllib3.util.retry', 'urllib3.util.ssl_', 'urllib3.util.ssl_match_hostname', 'urllib3.util.ssltransport', 'urllib3.util.timeout', 'urllib3.util.url', 'urllib3.util.util', 'urllib3.util.wait', 'mutagen', 'brotli', 'certifi', 'secretstorage', 'curl_cffi']
+OK: dist\ListeningEOITrainer\ListeningEOITrainer.exe 
